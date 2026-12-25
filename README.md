@@ -2,7 +2,7 @@
 
 Small WooCommerce snippets for store rules that shops keep rebuilding: minimum and maximum order quantities, catalog mode with hidden prices and a quote link, and pre-order items in mixed carts. Each file is a starting point for a site-specific plugin or a child theme. They are not a plugin.
 
-**Status.** Every file parses under PHP 8.2.0 (see [VERIFY.md](VERIFY.md)). None has been run inside WordPress or WooCommerce. Test on a staging site before you use one.
+**Status.** All 14 files were loaded in WordPress 7.1.5 with WooCommerce 11.3.1 on a test site, and the checks pass for the behaviour they describe (see [VERIFY.md](VERIFY.md) for what was and was not run). Test on your own staging site before you use one.
 
 ## Index
 
