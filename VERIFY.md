@@ -1,5 +1,19 @@
 # PHP and WordPress verification
 
+## Result, 2026-12-26: AJAX add-to-cart and the Store API, in part
+
+The same runtime and the same 14 files, with three more paths run in-process: through WooCommerce's AJAX handler and the Store API's request handler, not over HTTP through a web server. 347 checks, 318 pass and 29 fail. The 29 failures are in the test's own expectations, not in the snippets, and the paths they cover are not claimed below.
+
+Verified (executed):
+- AJAX add-to-cart: for all 14 files, the minimum, maximum, step and cart-minimum notices fire after an AJAX add, with the exact messages. The pre-order second item is refused. Adding follows the quote rule: a guest cannot add a product whose quote removal is on, and a logged-in customer cannot either when prices are hidden for everyone; otherwise both can (81 of 81 checks).
+- Store API add-item: the second pre-order item is refused in both orders with the snippet's message, and two in-stock items are accepted (4 files, 12 of 12 checks).
+- Store API product data for catalog files: the guest sees the configured price text; the logged-in customer sees the real price, or the same hidden text where prices are hidden for everyone (4 of 5 catalog files; the fifth fails only on an encoding comparison in the test).
+
+Not verified (checked, not claimed):
+- Store API quantity rules. WooCommerce adjusts a requested quantity to the minimum, maximum and step before the snippet's checks run, so the quantity messages did not appear on that path. The test setup needs to change before this can be claimed.
+- Block checkout. The checkout gate did not show the snippet's messages in the test, and this is not confirmed.
+- A single-product page render. A product request runs the swap, but no theme page was rendered.
+
 ## Result, 2026-12-25: executed in WordPress and WooCommerce
 
 Each file in `snippets/` was loaded in WordPress 7.1.5 with WooCommerce 11.3.1 on a private test site, one PHP process per file, and checked against what its options promise. The earlier result (every file parses under PHP 8.2.0) still holds.
@@ -28,8 +42,7 @@ Negative controls: two deliberately broken copies (minimum quantity 2 changed to
 - Pre-order mixed cart: the second item is refused, in both orders, through the storefront add-to-cart form path. Two in-stock items are still allowed.
 
 ### Not verified (still inferred)
-- A full single-product page request. The swap is registered and its link output is rendered, but the page was not requested.
-- AJAX add-to-cart and the Store API (block cart and checkout). The pre-order check also runs in the Store API, which was not exercised.
+- A full single-product page render, the Store API quantity rules and block checkout. Partly run on 2026-12-26; see that section above.
 - MySQL, a real browser, real customer logins, theme output, and tax settings other than WooCommerce defaults.
 - Other WordPress or WooCommerce versions.
 
