@@ -24,4 +24,4 @@ A snippet that covers only the shop loop gives a false sense of security. That i
 
 ## Maintained options
 
-Where the rule must hold on every route, a maintained plugin with a test matrix is safer than a hand-written filter. The Copperquill catalog and rule plugins are listed in the [README](../README.md).
+Where the rule must hold on every route, a maintained plugin with a test matrix is safer than a hand-written filter. [Hide Products by User Role](https://wordpress.org/plugins/copperquill-hide-products-by-role/) is free on WordPress.org. [Hide Products by User Role Pro](https://mercuriocreations.com/hide-products-pro?src=gh-snippets) is €49 a year incl. VAT and is a separate product. The other maintained options are listed in the [README](../README.md).
