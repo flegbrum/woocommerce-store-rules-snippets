@@ -21,11 +21,14 @@ WooCommerce's block cart and block checkout add and price items through the Stor
 
 ## Maintained plugins (free, WordPress.org)
 
-- [Copperquill Min/Max Order Rules for WooCommerce](https://wordpress.org/plugins/copperquill-minmax-order-rules-for-woocommerce/)
-- [Copperquill Catalog Mode & Quote Requests](https://wordpress.org/plugins/copperquill-catalog-mode-quote-requests/)
-- [Copperquill Pre-Order Hold for WooCommerce](https://wordpress.org/plugins/copperquill-pre-order-hold-for-woocommerce/)
+- [Min/Max Order Rules for WooCommerce](https://wordpress.org/plugins/copperquill-minmax-order-rules-for-woocommerce/)
+- [Catalog Mode & Quote Requests](https://wordpress.org/plugins/copperquill-catalog-mode-quote-requests/)
+- [Pre-Order Hold & Release Date for WooCommerce](https://wordpress.org/plugins/copperquill-pre-order-hold-for-woocommerce/)
+- [Hide Products by User Role for WooCommerce](https://wordpress.org/plugins/copperquill-hide-products-by-role/): per-product role hiding across shop, search, blocks, Store API, REST and sitemaps.
 
 The Pro versions go further. Order Limits Pro adds variation-level limits and user-role cart rules. Catalog Mode & Quote Requests Pro adds hidden prices by role and category, quote exports and extra form fields. [All-Access](https://mercuriocreations.com/all-access-pro?src=gh-snippets) bundles all three. Product pages: [Order Limits Pro](https://mercuriocreations.com/order-limits-pro?src=gh-snippets), [Catalog Mode Pro](https://mercuriocreations.com/catalog-mode-pro?src=gh-snippets), [Pre-Order Hold Pro](https://mercuriocreations.com/pre-order-hold-pro?src=gh-snippets), and [All-Access](https://mercuriocreations.com/all-access-pro?src=gh-snippets).
+
+[Hide Products by User Role Pro](https://mercuriocreations.com/hide-products-pro?src=gh-snippets) hides whole products from a customer role. It costs €49 a year incl. VAT and is a separate product: it is not included in All-Access.
 
 ## Interactive tools
 
